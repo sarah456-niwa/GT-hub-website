@@ -50,7 +50,7 @@ export default function Applications() {
         >
           <defs>
             <clipPath id="appSideCurve" clipPathUnits="objectBoundingBox">
-              <path d="M 0.14,0 L 1,0 L 1,1 L 0.04,1 C 0.15,0.68 0.01,0.32 0.14,0 Z" />
+              <path d="M 0.14,0 L 0.94,0 Q 1,0 1,0.06 L 1,0.94 Q 1,1 0.94,1 L 0.04,1 C 0.15,0.68 0.01,0.32 0.14,0 Z" />
             </clipPath>
           </defs>
         </svg>
