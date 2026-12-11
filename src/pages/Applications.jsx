@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { CTA } from "../components/Sections";
+import { assetUrl } from "../data";
 
 const items = [
   [
@@ -65,7 +66,7 @@ export default function Applications() {
           </div>
           <div className="page-hero-curved-media">
             <img
-              src="/Stressed%20with%20online%20application.jpeg"
+              src={assetUrl("Stressed%20with%20online%20application.jpeg")}
               alt="Getting help with stressful online applications"
             />
             <svg

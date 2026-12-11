@@ -1236,7 +1236,7 @@ h3 {
 
 .hero.hero-photo {
     background-color: #071b5b;
-    background-image: url("/tech pic.jpeg");
+    background-image: var(--hero-bg, url("/tech pic.jpeg"));
     background-position: right 5% center;
     background-size: auto 88%;
     background-repeat: no-repeat
@@ -1383,7 +1383,7 @@ h3 {
 @media(max-width:900px) {
     .hero.hero-photo {
         background-color: #071b5b;
-        background-image: url("/tech pic.jpeg");
+        background-image: var(--hero-bg, url("/tech pic.jpeg"));
         background-position: center bottom 24px;
         background-size: auto 300px;
         background-repeat: no-repeat;

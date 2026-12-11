@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, CheckCircle2, MessageCircle } from "lucide-react";
 import { CTA } from "../components/Sections";
-import { businessSystems, contactInfo } from "../data";
+import { assetUrl, businessSystems, contactInfo } from "../data";
 
 const CATEGORIES = ["All", "Core Operations", "Finance & Sales", "Sector & Specialized"];
 
@@ -29,7 +29,7 @@ export default function BusinessSystems() {
           </div>
           <div className="page-hero-media">
             <img
-              src="/Manage%20systems%20digitally%20not%20manually.jpeg"
+              src={assetUrl("Manage%20systems%20digitally%20not%20manually.jpeg")}
               alt="Manage business systems digitally instead of manually"
             />
           </div>

@@ -208,6 +208,9 @@ export const businessSystems = [
   },
 ];
 
+export const assetUrl = (path) =>
+  `${import.meta.env.BASE_URL}${String(path).replace(/^\/+/, "")}`;
+
 export const contactInfo = {
   email: "snuwahereza0@gmail.com",
   phoneDisplay: "+256 787 102 857",

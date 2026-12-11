@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { PageHero, CTA } from "../components/Sections";
-import { projects } from "../data";
+import { assetUrl, projects } from "../data";
 
 export default function Portfolio() {
   return (
@@ -19,7 +19,7 @@ export default function Portfolio() {
                 {p.image ? (
                   <div className="project-visual project-visual-img">
                     <span>{p.type}</span>
-                    <img src={p.image} alt={p.title} />
+                    <img src={assetUrl(p.image)} alt={p.title} />
                   </div>
                 ) : (
                   <div className={`project-visual visual-${i + 1}`}>

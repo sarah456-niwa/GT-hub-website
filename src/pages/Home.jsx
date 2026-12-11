@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, Code2, Globe, Smartphone, Sparkles } from "lucide-react";
-import { services, projects } from "../data";
+import { assetUrl, services, projects } from "../data";
 import { ServiceGrid, CTA } from "../components/Sections";
 
 export default function Home() {
   return <>
-    <section className="hero hero-photo"><div className="container hero-grid">
+    <section className="hero hero-photo" style={{ "--hero-bg": `url("${assetUrl("tech%20pic.jpeg")}")` }}><div className="container hero-grid">
       <div className="hero-copy"><span className="eyebrow"><Sparkles size={15}/> TECHNOLOGY • DESIGN • DIGITAL SOLUTIONS</span>
         <h1>Building digital solutions.<br/><span>Simplifying your world.</span></h1>
         <p>We design, develop and support innovative software and digital solutions for individuals, businesses and organizations.</p>
