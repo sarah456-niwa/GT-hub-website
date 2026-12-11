@@ -215,10 +215,10 @@ export const contactInfo = {
   email: "snuwahereza0@gmail.com",
   phoneDisplay: "+256 787 102 857",
   phoneHref: "tel:+256787102857",
-  whatsappDigits: "256787102856",
-  whatsappDisplay: "+256 787 102 856",
+  whatsappDigits: "256787102857",
+  whatsappDisplay: "+256 787 102 857",
   whatsappUrl:
-    "https://wa.me/256787102856?text=Hello%20Global%20TechHub%2C%20I%20would%20like%20to%20inquire%20about%20your%20services.",
+    "https://wa.me/256787102857?text=Hello%20Global%20TechHub%2C%20I%20would%20like%20to%20inquire%20about%20your%20services.",
   location: "Kampala, Uganda",
 };
 
